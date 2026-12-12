@@ -10,6 +10,10 @@ $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 # Opt in to scudo
 PRODUCT_USE_SCUDO := true
 
+# battery stats viewer
+PRODUCT_PACKAGES += \
+    BatteryStatsViewer
+
 # inherit some rr stuff
 RR_MAINTAINER := Duhjoker
 WITH_GMS := true
